@@ -1,0 +1,9 @@
+subscription_id    = "00000000-0000-0000-0000-000000000000"
+location           = "eastus"
+secondary_location = "westus"
+# alt_location       = "eastus2" # if SQL, PostgreSQL, Synapse or App Service are blocked in location
+# enable_app_service = false     # if the subscription has no App Service quota yet
+
+# Off by default to keep the package's cost down:
+# enable_vcore_sql_database  = true
+# enable_application_gateway = true
